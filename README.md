@@ -1,2 +1,2 @@
 # tab-tracker
-Small projects that tracks how many times a player has pressed TAB in a game and the time spent pressing it. Made out of spite against a Unity script/UI thing that [Ogulcan Kaya](https://github.com/RapidKebab) made.
+Console utility that tracks how often TAB is pressed (and for how long) during gameplay. Built because I was convinced I could make a better version than a friend's Unity implementation.
